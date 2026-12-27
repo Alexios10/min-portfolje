@@ -25,7 +25,7 @@ type Project = {
 const workProjects: WorkProject[] = [
   {
     title: "Hoolsy – lydgjenkjenning og backend",
-    role: "Fullstack-utvikler",
+    role: "Utvikler (ulønnet, frivillig)",
     period: "jun. 2026 – nå",
     intro:
       "Hoolsy lager en plattform som gjenkjenner film, serier og lyd fra mobilen og viser hva som finnes i innholdet: produkter, steder, musikk og personer.",

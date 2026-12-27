@@ -51,9 +51,9 @@ const Hero: React.FC<HeroSectionProps> = ({ isVisible }) => {
               </p>
 
               <p className="text-gray-400 text-lg w-full sm:max-w-xl text-center md:text-left">
-                Jeg jobber som fullstack-utvikler hos Hoolsy, der jeg har bygget
-                lydgjenkjenningen i backend. Ved siden av har jeg bygget og
-                drifter{" "}
+                Jeg er nyutdannet og jobber som ulønnet utvikler hos Hoolsy, der
+                jeg har bygget lydgjenkjenningen i backend. Ved siden av har jeg
+                bygget og drifter{" "}
                 <a
                   href="https://www.minesoknader.no"
                   target="_blank"
