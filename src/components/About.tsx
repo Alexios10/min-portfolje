@@ -67,9 +67,10 @@ export const About = () => {
           <div className="space-y-4 text-gray-300 text-base md:text-lg leading-relaxed">
             <p>
               Jeg har bachelor i frontend- og mobilutvikling fra Høyskolen
-              Kristiania (2026) og jobber nå mest med backend hos Hoolsy:
-              TypeScript, Node.js, Fastify og PostgreSQL. I bachelorprosjektet
-              der hadde jeg ansvaret for frontend.
+              Kristiania (2026). I bachelorprosjektet hos Hoolsy hadde jeg
+              ansvaret for frontend. Etterpå fortsatte jeg der som ulønnet
+              utvikler, nå mest med backend: TypeScript, Node.js, Fastify og
+              PostgreSQL.
             </p>
             <p>
               Før jeg ble utvikler, tok jeg fagbrev som tømrer og jobbet over ti
